@@ -1,0 +1,12 @@
+# Dependencies & build
+node_modules/
+.next/
+out/
+dist/
+coverage/
+
+# Env & editor
+.env
+*.local
+.vscode/
+.DS_Store
